@@ -252,7 +252,7 @@ export default function DevenirCommissairePage() {
 
           {/* Séminaire triennal obligatoire */}
           {sportMode === "auto" && (
-            <div className="mt-10 rounded-[28px] border-2 border-[#FF5A1F]/30 bg-orange-50 p-6 lg:p-8">
+            <div id="seminaire" className="mt-10 scroll-mt-32 rounded-[28px] border-2 border-[#FF5A1F]/30 bg-orange-50 p-6 lg:p-8">
               <p className="text-xs font-black uppercase tracking-[0.2em] text-[#FF5A1F]">⏰ À ne pas manquer</p>
               <h3 className="mt-2 text-xl font-black text-zinc-900">Le séminaire obligatoire tous les 3 ans</h3>
               <p className="mt-2 text-zinc-700">
