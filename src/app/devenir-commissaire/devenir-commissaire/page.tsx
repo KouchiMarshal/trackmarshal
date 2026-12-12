@@ -250,6 +250,29 @@ export default function DevenirCommissairePage() {
             </div>
           </div>
 
+          {/* Séminaire triennal obligatoire */}
+          {sportMode === "auto" && (
+            <div className="mt-10 rounded-[28px] border-2 border-[#FF5A1F]/30 bg-orange-50 p-6 lg:p-8">
+              <p className="text-xs font-black uppercase tracking-[0.2em] text-[#FF5A1F]">⏰ À ne pas manquer</p>
+              <h3 className="mt-2 text-xl font-black text-zinc-900">Le séminaire obligatoire tous les 3 ans</h3>
+              <p className="mt-2 text-zinc-700">
+                Comme tous les encadrants du sport automobile, les commissaires doivent participer à un
+                séminaire triennal pour pouvoir contracter ou renouveler leur licence — Commissaire A, B
+                ou C. Objectif : actualiser les connaissances réglementaires, favoriser le partage
+                d&apos;expérience et homologuer les bonnes pratiques.
+              </p>
+              <ul className="mt-3 space-y-1.5 text-sm text-zinc-700">
+                <li>• Depuis 2026, la FFSA propose ce séminaire au format e-learning, accessible depuis un PC ou un Mac — pas besoin de vous déplacer. Il suffit pour valider les licences Commissaire A, B et/ou C.</li>
+                <li>• Une session en présentiel reste organisée par votre Ligue pour les licenciés ne disposant pas de moyens informatiques (places limitées).</li>
+                <li>• Dates, lien d&apos;inscription et « Guide pratique — Inscription Séminaire » : communiqués par votre ASA/ASK ou votre Ligue régionale, généralement à l&apos;automne.</li>
+              </ul>
+              <p className="mt-3 text-sm text-zinc-700">
+                Une question, une difficulté d&apos;inscription ? Écrivez à{" "}
+                <a href="mailto:officiels@ffsa.org" className="font-bold text-[#FF5A1F] underline">officiels@ffsa.org</a>.
+              </p>
+            </div>
+          )}
+
           {/* Conditions EICOB */}
           {sportMode === "auto" && (
             <div className="mt-10 rounded-[28px] border border-blue-200 bg-blue-50 p-6 lg:p-8">
@@ -288,7 +311,7 @@ export default function DevenirCommissairePage() {
               <span className="font-bold text-zinc-700">Sources :</span>{" "}
               {sportMode === "moto"
                 ? "Dossier Candidat Commissaire de Piste FFM — Version janvier 2023 (Formation des Officiels, Fédération Française de Motocyclisme) · Règlement Sportif FFM 2025."
-                : "Devenir Commissaire — Les étapes clés (FFSA, 2026) · Règlement Général des Épreuves Automobile FFSA — Généralités 2024 (Art. 3 — Licences et grades des officiels) · Règlement Sportif FFSA 2025."}
+                : "Devenir Commissaire — Les étapes clés (FFSA, 2026) · Règlement Général des Épreuves Automobile FFSA — Généralités 2024 (Art. 3 — Licences et grades des officiels) · Règlement Sportif FFSA 2025 · Communications FFSA aux commissaires (2026) sur le séminaire triennal obligatoire."}
               {" "}Ces contenus sont fournis à titre pédagogique — les règlements peuvent évoluer chaque saison.
             </p>
           </div>
