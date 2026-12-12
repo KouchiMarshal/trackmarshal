@@ -10,14 +10,14 @@ const stepsFFSA = [
   {
     num: "01",
     title: "Rejoindre une ASA ou une ASK",
-    description: "L'ASA (Association Sportive Automobile) est le club local affilié à la FFSA pour les épreuves auto. Pour le karting, rejoignez une ASK (Association Sportive Karting) affiliée à une Ligue de Karting. Ces clubs sont votre point d'entrée obligatoire pour obtenir votre licence et participer aux épreuves.",
-    tip: "Trouvez l'ASA ou l'ASK la plus proche sur le site de la FFSA (ffsa.org). La plupart proposent des journées portes ouvertes ou des réunions d'information.",
+    description: "L'ASA (Association Sportive Automobile) est le club local affilié à la FFSA pour les épreuves auto. Pour le karting, rejoignez une ASK (Association Sportive Karting) affiliée à une Ligue de Karting. Ces clubs collectent les licences, assurent l'organisation technique et administrative des épreuves et sont votre point d'entrée obligatoire. Une fois votre ASA ou ASK sélectionnée et validée, elle reste valable pour la saison en cours — tout changement entraîne des frais de dossier.",
+    tip: "Trouvez l'ASA ou l'ASK la plus proche sur ffsa.org/la-ffsa/ligues-clubs, ou sur le site de votre Ligue régionale. La plupart proposent des journées portes ouvertes ou des réunions d'information.",
   },
   {
     num: "02",
     title: "Suivre la formation initiale",
-    description: "La FFSA propose désormais une plateforme e-learning accessible sur ffsa.org pour les primo-licenciés (commissaire C). Les modules abordent les institutions du sport auto, les drapeaux, les procédures de sécurité et le rôle du commissaire. Des regroupements régionaux en présentiel complètent la formation théorique.",
-    tip: "La formation peut être suivie en ligne avant votre première épreuve. Consultez ffsa.org/divers/commissaires pour accéder aux ressources.",
+    description: "La FFSA a ouvert en 2024 une plateforme e-learning permettant d'obtenir un diplôme certifiant pour devenir National Commissaire « C ». Les modules abordent les institutions du sport auto, les drapeaux, les procédures de sécurité et le rôle du commissaire. Des regroupements régionaux en présentiel complètent la formation théorique.",
+    tip: "La formation peut être suivie en ligne avant votre première épreuve. Les documents de formation sont accessibles sur ffsa.org/divers/commissaires ; votre licence se contracte ensuite sur licence.ffsa.org.",
   },
   {
     num: "03",
@@ -250,6 +250,24 @@ export default function DevenirCommissairePage() {
             </div>
           </div>
 
+          {/* Conditions EICOB */}
+          {sportMode === "auto" && (
+            <div className="mt-10 rounded-[28px] border border-blue-200 bg-blue-50 p-6 lg:p-8">
+              <p className="text-xs font-black uppercase tracking-[0.2em] text-blue-700">Pour aller plus loin</p>
+              <h3 className="mt-2 text-xl font-black text-zinc-900">Obtenir la licence EICOB (Commissaire international B)</h3>
+              <p className="mt-2 text-zinc-700">Cette licence permet d&apos;officier à l&apos;international. Conditions de délivrance :</p>
+              <ul className="mt-3 space-y-1.5 text-sm text-zinc-700">
+                <li>• Être âgé de 18 ans minimum.</li>
+                <li>• Avoir été titulaire d&apos;une licence nationale Commissaire C (ENCOC).</li>
+                <li>• Avoir reçu un avis favorable du Responsable Formation de la Ligue de rattachement.</li>
+                <li>• Avoir été reçu à l&apos;examen de Commissaire B, organisé via le Responsable de Formation de votre Ligue.</li>
+              </ul>
+              <p className="mt-3 text-sm text-zinc-700">
+                <span className="font-bold">Renouvellement :</span> participation à un séminaire tous les trois ans.
+              </p>
+            </div>
+          )}
+
           {/* FAQ */}
           <div className="mt-20">
             <h2 className="text-2xl font-black text-zinc-900 lg:text-3xl">Questions fréquentes</h2>
@@ -270,7 +288,7 @@ export default function DevenirCommissairePage() {
               <span className="font-bold text-zinc-700">Sources :</span>{" "}
               {sportMode === "moto"
                 ? "Dossier Candidat Commissaire de Piste FFM — Version janvier 2023 (Formation des Officiels, Fédération Française de Motocyclisme) · Règlement Sportif FFM 2025."
-                : "Devenir Commissaire — Les étapes clés (FFSA, 2025) · Règlement Général des Épreuves Automobile FFSA — Généralités 2024 (Art. 3 — Licences et grades des officiels) · Règlement Sportif FFSA 2025."}
+                : "Devenir Commissaire — Les étapes clés (FFSA, 2026) · Règlement Général des Épreuves Automobile FFSA — Généralités 2024 (Art. 3 — Licences et grades des officiels) · Règlement Sportif FFSA 2025."}
               {" "}Ces contenus sont fournis à titre pédagogique — les règlements peuvent évoluer chaque saison.
             </p>
           </div>

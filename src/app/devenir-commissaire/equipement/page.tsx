@@ -40,6 +40,12 @@ const circuitItems = [
     description:
       "Lors des épreuves nocturnes, une chasuble réfléchissante est obligatoire pour être identifié rapidement par les pilotes en cas d'intervention sur la piste. Des plaques réfléchissantes remplacent les drapeaux dans l'obscurité.",
   },
+  {
+    emoji: "🎧",
+    name: "Protection auditive (facultatif, usage plutôt circuit)",
+    description:
+      "Casque antibruit ou bouchons d'oreilles pour vous protéger du bruit environnant, en particulier sur les postes proches de la piste. Facultatif mais fortement recommandé sur circuit.",
+  },
 ];
 
 const routeItems = [
@@ -116,7 +122,13 @@ const essentielsItems = [
     emoji: "📋",
     name: "Carnet et stylo",
     description:
-      "Pour noter le passage des voitures (numéros, incidents) et remplir les fiches de poste si demandé. Une montre synchronisée sur l'heure donnée par la DC est aussi précieuse.",
+      "Pour noter le passage des voitures (numéros, incidents) et remplir les fiches de poste si demandé. Une montre ou un smartphone réglé sur l'heure communiquée par la direction de course est aussi précieux.",
+  },
+  {
+    emoji: "🪢",
+    name: "Ceinturon (facultatif)",
+    description:
+      "Pour accrocher vos différents accessoires (sifflet, coupe-sangle, lampe) et les avoir à portée de main en intervention.",
   },
 ];
 
@@ -233,7 +245,7 @@ export default function EquipementPage() {
             <span className="shrink-0 text-lg">📄</span>
             <p className="text-sm leading-relaxed text-zinc-500">
               <span className="font-bold text-zinc-700">Sources :</span>{" "}
-              Règlement Général des Épreuves Automobile FFSA — Généralités 2024 (Art. 2.6 Annexe H — tenue et équipement des commissaires de piste) · Règlement Sportif FFSA 2025.
+              Règlement Général des Épreuves Automobile FFSA — Généralités 2024 (Art. 2.6 Annexe H — tenue et équipement des commissaires de piste) · Règlement Sportif FFSA 2025 · FFSA, <em>Devenir Commissaire — Les étapes clés</em> (2026, équipement idéal du commissaire).
               Ces contenus sont fournis à titre pédagogique — l&apos;organisateur et le briefing de la direction de course font foi pour chaque épreuve.
             </p>
           </div>
