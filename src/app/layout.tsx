@@ -5,6 +5,7 @@ import "./globals.css";
 
 import { Toaster } from "react-hot-toast";
 import RegisterSW from "@/components/pwa/register-sw";
+import SeminarInfoPopup from "@/components/layout/seminar-info-popup";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
@@ -117,6 +118,8 @@ export default function RootLayout({
         <RegisterSW />
 
         {children}
+
+        <SeminarInfoPopup />
 
         <Analytics />
         <SpeedInsights />

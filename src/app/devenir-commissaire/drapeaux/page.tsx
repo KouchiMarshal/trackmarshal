@@ -51,7 +51,7 @@ const flags: Flag[] = [
         name: "Circuit asphalte",
         presentation: "AGITÉ",
         presentationColor: PRES.agite,
-        note: "Délégué aux postes sur ORDRE DC uniquement. Essais → stands ; Course → ligne drapeau rouge ou stands dans l'ordre.",
+        note: "Délégué aux postes sur ORDRE DC uniquement. Essais → stands ; Course → ligne drapeau rouge ou stands dans l'ordre. Nouveauté 2026 : peut aussi être délégué dans les 3 derniers postes commissaires avant l'entrée de la voie des stands, mais présenté UNIQUEMENT sur ordre du DC.",
       },
       {
         name: "Tout-terrain",
@@ -63,7 +63,7 @@ const flags: Flag[] = [
         name: "Rallye",
         presentation: "AGITÉ",
         presentationColor: PRES.agite,
-        note: "Délégué aux P.K. sur ORDRE DC. Activé également via le voyant LED rouge du boîtier géolocalisation embarqué. L'équipage s'arrête immédiatement.",
+        note: "Nouveauté 2026 : présenté AGITÉ dans les P.K. commissaires disposés le long de l'E.S., UNIQUEMENT sur ordre du DC au PC, activé depuis et par le boîtier de géolocalisation embarqué (voyant LED rouge clignotant, visible des deux membres d'équipage). Dès l'activation, l'équipage doit immédiatement ralentir et maintenir cette vitesse réduite jusqu'à la fin de la spéciale, voire s'arrêter et suivre les instructions des commissaires ou des pilotes des véhicules d'intervention rencontrés. Tout équipage ayant reçu le drapeau rouge pourra se voir attribuer un temps de référence pour l'ES.",
       },
       {
         name: "Course de côte",
@@ -1042,7 +1042,7 @@ export default function DrapeauxPage() {
           <div className="mt-12 flex items-start gap-3 rounded-[24px] border border-zinc-200 bg-white p-5 shadow-sm">
             <span className="shrink-0 text-lg">📄</span>
             <p className="text-sm leading-relaxed text-zinc-500">
-              <span className="font-bold text-zinc-700">Sources auto :</span> Dépliant FFSA <em>Drapeaux et Signaux 2026</em> · Règlement Sportif FFSA — Procédures Circuit Asphalte 2025 · Règlement Sportif FFSA 2025 (rallye, course de côte, karting, tout-terrain).{" "}
+              <span className="font-bold text-zinc-700">Sources auto :</span> Dépliant FFSA <em>Drapeaux et Signaux 2026</em> (nouveautés 2026 incluses) · Règlement Sportif FFSA — Procédures Circuit Asphalte 2025 · Règlement Sportif FFSA 2025 (rallye, course de côte, karting, tout-terrain).{" "}
               <span className="font-bold text-zinc-700">Sources moto :</span> Dossier Candidat Commissaire de Piste FFM — Version janvier 2023 · Règles Techniques et de Sécurité FFM (Art. 8 Vitesse, Art. 6 Motocross) · Dépliant FFM <em>Drapeaux en usage sur les épreuves motocyclistes</em>.
               Ces contenus sont fournis à titre pédagogique — consultez toujours le règlement particulier de l&apos;épreuve et le briefing de la direction de course.
             </p>

@@ -295,7 +295,7 @@ const procedures: Procedure[] = [
         name: "Circuit asphalte",
         status: "ORDRE DC",
         statusColor: STATUS.adapte,
-        note: "Présenté uniquement sur ORDRE DC. Délégué à tous les postes. Essais → voitures rejoignent les stands ; Course → voitures rejoignent la ligne de drapeau rouge ou les stands dans l'ordre.",
+        note: "Présenté uniquement sur ORDRE DC. Délégué à tous les postes. Essais → voitures rejoignent les stands ; Course → voitures rejoignent la ligne de drapeau rouge ou les stands dans l'ordre. Reprise selon distance parcourue : moins de 2 tours → nouveau départ sur la grille d'origine ; entre 2 tours et 75 % de la distance/temps prévu → nouveau départ pour une 2ᵉ partie de course, grille reconstituée au classement du tour précédent l'arrêt ; plus de 75 % → course terminée, voitures en parc fermé.",
       },
       {
         name: "Tout-terrain",
@@ -452,7 +452,7 @@ const procedures: Procedure[] = [
         name: "Circuit asphalte",
         status: "DÉPART ARRÊTÉ",
         statusColor: STATUS.oui,
-        note: "Procédure classique : pré-grille (H-20 min), tour de reconnaissance, tour de formation, puis 5 feux rouges qui s'éteignent. Procédure allégée possible selon règlement. Départ sous Safety Car possible si mauvaises conditions.",
+        note: "Procédure classique, minutage de référence : H-30 min pré-grille, H-10 ouverture pré-grille / feu vert sortie des stands, H-5 fermeture pré-grille et allumage des 5 feux ROUGES, H-4 fermeture des stands (feu rouge sortie stands), H-1 panneau MOTEUR puis ÉVACUATION, H-15 s panneau « 15 secondes », H départ du tour de formation. Procédure allégée possible selon règlement particulier (pré-grille dès H-35 min). Départ sous Safety Car possible si mauvaises conditions d'adhérence ou de visibilité.",
       },
       {
         name: "Tout-terrain",
@@ -580,6 +580,57 @@ const procedures: Procedure[] = [
         status: "STANDARD",
         statusColor: STATUS.oui,
         note: "Damier agité sur la ligne d'arrivée. Procédure identique au motocross. Parc fermé dès le passage sous le damier.",
+      },
+    ],
+  },
+  {
+    emoji: "⚖️",
+    title: "Infractions & pénalités (circuit asphalte)",
+    headerBg: "bg-rose-50 border-rose-200",
+    headerText: "text-rose-700",
+    contexte:
+      "Le commissaire ne sanctionne pas : il observe et rapporte. C'est la direction de course et le collège des commissaires sportifs qui décident de la pénalité applicable.",
+    role: "Observer précisément l'infraction (numéro du pilote, nature, moment), la signaler immédiatement au chef de poste puis consigner un rapport écrit.",
+    etapes: [
+      "Non-respect des drapeaux : en essais, panneau « STOP AND GO » + annulation du meilleur temps réalisé (sanction pouvant être accentuée selon la gravité) ; en course, pénalité en temps ou panneau « PASSAGE voie des STANDS Drive Through ».",
+      "Conduite antisportive : mêmes sanctions que le non-respect des drapeaux, en essais comme en course.",
+      "Non-respect des consignes de sécurité en zone des stands ou aire de signalisation : panneau « STOP AND GO » en essais.",
+      "Départ anticipé, simulation de départ au tour de formation, ou non-respect des distances imposées lors du tour de formation : pénalité en temps ou Drive Through, avec le numéro du pilote concerné affiché.",
+      "Dépassement interdit lors du tour de formation précédant un départ lancé ou sous procédure Safety Car : pénalité en temps ou Drive Through.",
+      "Non-respect du temps imparti à un arrêt aux stands, ou du temps de conduite défini au règlement particulier : panneau « STOP AND GO », durée de pénalité fixée selon l'infraction constatée.",
+    ],
+    pointCritique:
+      "La vigilance du commissaire est déterminante : signalez l'infraction à l'oral dès qu'elle survient, puis confirmez-la par un rapport écrit — numéro du pilote toujours inclus.",
+    disciplines: [
+      {
+        name: "Circuit asphalte",
+        status: "OUI",
+        statusColor: STATUS.oui,
+        note: "Barème détaillé dans le Manuel Formation Commissaire — Procédures Circuit Asphalte. Les sanctions (Stop and Go, Drive Through, pénalité en temps) sont décidées par la direction de course et le collège des commissaires sportifs.",
+      },
+      {
+        name: "Tout-terrain",
+        status: "NON",
+        statusColor: STATUS.non,
+        note: "Système de pénalités propre, défini par le règlement particulier de l'épreuve.",
+      },
+      {
+        name: "Rallye",
+        status: "NON",
+        statusColor: STATUS.non,
+        note: "Pénalités définies par le règlement particulier (temps forfaitaires, exclusion). Non détaillées dans ce manuel circuit.",
+      },
+      {
+        name: "Course de côte",
+        status: "NON",
+        statusColor: STATUS.non,
+        note: "Pénalités définies par le règlement particulier de l'épreuve.",
+      },
+      {
+        name: "Karting",
+        status: "NON",
+        statusColor: STATUS.non,
+        note: "Pénalités définies par le règlement particulier (souvent Stop and Go adapté au format karting).",
       },
     ],
   },
